@@ -1,8 +1,8 @@
-# Project Rhetis (VocalPace) — Team Rhetis
+# Project Rhetis — Team Rhetis
 
 > **Real-Time Speaking & Breathing Biofeedback (Web Serial + ESP32-C3) + Gemini AI Post-Session Coaching**
 
-Project Rhetis (**VocalPace** by **Team Rhetis**) is a dark-mode-first browser Web Application (**React + TypeScript + Vite + Tailwind CSS**) paired with an **ESP32-C3 Super Mini** breadboard prototype over **USB Type-C** using the browser **Web Serial API** (**Google Chrome** / **Microsoft Edge**).
+Project Rhetis (by **Team Rhetis**) is a dark-mode-first browser Web Application (**React + TypeScript + Vite + Tailwind CSS**) paired with an **ESP32-C3 Super Mini** breadboard prototype over **USB Type-C** using the browser **Web Serial API** (**Google Chrome** / **Microsoft Edge**).
 
 During speaking practice, the ESP32-C3 processes live audio from an **INMP441** MEMS microphone on-device, drives a **1027** coin vibration motor for silent haptic pacing/breathing cues, and streams 20 Hz telemetry to the web app for zero-cognitive-load peripheral visual feedback and **Gemini 2.5 Flash** post-session coaching.
 
